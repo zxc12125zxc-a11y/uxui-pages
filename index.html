@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="warm" data-font-size="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4 สกิล GitHub ดาวเกินแสนสำหรับงาน UX/UI และวิศวกรรม — ยูเอ็กซ์ยูไอ Pages</title>
+  <meta
+    name="description"
+    content="คู่มืออ่านยาวสรุป 4 สกิลฟรีบน GitHub ได้แก่ UI UX Pro Max, gstack, agent-skills และ Archify พร้อมแผนภาพเชิงโต้ตอบและเช็กลิสต์ก่อนนำไปใช้งานจริง"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F172A'/%3E%3Cpath d='M9 22a2.5 2.5 0 0 1 2.5-2.5H23V8H11.5A2.5 2.5 0 0 0 9 10.5V22Z' fill='none' stroke='%23FFFBEB' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-article" class="skip-link">ข้ามไปยังเนื้อหาบทความ</a>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="reading-progress"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" id="brand-link">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+          </svg>
+        </span>
+        <span>ยูเอ็กซ์ยูไอ <span class="brand-sub">Pages</span></span>
+      </a>
+
+      <nav class="reader-toolbar" aria-label="เครื่องมือปรับการอ่าน">
+        <button
+          type="button"
+          class="icon-btn toc-mobile-btn"
+          id="toc-toggle"
+          aria-expanded="false"
+          aria-controls="toc-aside"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="8" y1="6" x2="21" y2="6" />
+            <line x1="8" y1="12" x2="21" y2="12" />
+            <line x1="8" y1="18" x2="21" y2="18" />
+            <circle cx="4" cy="6" r="1" />
+            <circle cx="4" cy="12" r="1" />
+            <circle cx="4" cy="18" r="1" />
+          </svg>
+          <span>สารบัญ</span>
+        </button>
+
+        <div class="segmented" role="group" aria-label="ขนาดตัวอักษร">
+          <button type="button" class="tool-btn" data-font="sm" aria-pressed="false" title="ตัวอักษรเล็ก">A-</button>
+          <button type="button" class="tool-btn" data-font="md" aria-pressed="true" title="ตัวอักษรปกติ">A</button>
+          <button type="button" class="tool-btn" data-font="lg" aria-pressed="false" title="ตัวอักษรใหญ่">A+</button>
+        </div>
+
+        <div class="segmented" role="group" aria-label="ธีมสีพื้นหลัง">
+          <button type="button" class="tool-btn" data-theme-set="warm" aria-pressed="true" title="กระดาษอุ่น">
+            อุ่น
+          </button>
+          <button type="button" class="tool-btn" data-theme-set="light" aria-pressed="false" title="สว่าง">
+            สว่าง
+          </button>
+          <button type="button" class="tool-btn" data-theme-set="dark" aria-pressed="false" title="กลางคืน">
+            มืด
+          </button>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="bookmark-btn"
+          aria-pressed="false"
+          aria-label="บันทึกหน้านี้ไว้อ่านภายหลัง"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+          </svg>
+          <span class="bookmark-label">บันทึก</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell" id="top">
+    <aside class="toc-aside" id="toc-aside" aria-label="สารบัญบทความ">
+      <p class="toc-label">สารบัญ</p>
+      <ol class="toc-list" id="toc-list">
+        <li><a href="#intro" class="toc-link is-active">ภาพรวมของ 4 สกิล</a></li>
+        <li><a href="#workflow-map" class="toc-link">แผนภาพการทำงานร่วมกัน</a></li>
+        <li><a href="#skill-ui-ux" class="toc-link">1. UI UX Pro Max</a></li>
+        <li><a href="#skill-gstack" class="toc-link">2. gstack</a></li>
+        <li><a href="#skill-agent" class="toc-link">3. agent-skills</a></li>
+        <li><a href="#skill-archify" class="toc-link">4. Archify</a></li>
+        <li><a href="#comparison" class="toc-link">ตารางเปรียบเทียบ</a></li>
+        <li><a href="#checklist" class="toc-link">ข้อควรระวังและเช็กลิสต์</a></li>
+      </ol>
+
+      <div class="toc-meta">
+        <div class="toc-meta-row">
+          <span>ความคืบหน้า</span>
+          <span class="toc-meta-value" id="toc-percent">0%</span>
+        </div>
+        <div class="toc-meta-row">
+          <span>เวลาอ่าน</span>
+          <span class="toc-meta-value">~7 นาที</span>
+        </div>
+        <div class="toc-meta-row">
+          <span>โหมดเลย์เอาต์</span>
+          <span class="toc-meta-value">66ch Swiss</span>
+        </div>
+      </div>
+    </aside>
+
+    <article class="article" id="main-article">
+      <header>
+        <div class="article-kicker">
+          <span>UX/UI &amp; Engineering Reading</span>
+          <span class="kicker-sep" aria-hidden="true">/</span>
+          <span>Issue 01</span>
+          <span class="kicker-sep" aria-hidden="true">/</span>
+          <span>December 2026</span>
+        </div>
+
+        <h1 class="article-title">4 สกิลฟรีบน GitHub ที่เปลี่ยน AI ให้คิดเป็นระบบ ตั้งแต่ออกแบบหน้าเว็บจนถึงตรวจงานจริง</h1>
+
+        <p class="article-subtitle">
+          บทความนี้ถอดแนวคิดจากคลิปแนะนำ 4 สกิลดาวเกินแสนของช่อง Readme 1st TH
+          และนำทั้ง 4 หลักการมาใช้สร้างหน้า Reading Page หน้านี้จริง ๆ
+          ทั้งระบบสีและฟอนต์ โครงสร้างการทำงานเป็นขั้น แผนภาพเชิงโต้ตอบ และการตรวจในเบราว์เซอร์จริง
+        </p>
+
+        <div class="byline">
+          <div class="byline-author">
+            <span class="author-badge" aria-hidden="true">UX</span>
+            <div>
+              <span class="author-name">ยูเอ็กซ์ยูไอ Pages Editorial</span>
+              <span>อัปเดตข้อมูล GitHub: 26 ธ.ค. 2026</span>
+            </div>
+          </div>
+
+          <div class="byline-stats">
+            <span>อ่านประมาณ 7 นาที</span>
+            <span>4 Repositories</span>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <div class="hero-frame">
+            <img
+              src="assets/hero-reading.jpg"
+              alt="ภาพประกอบสไตล์มินิมอลสวิสแสดงสมุดสถาปัตยกรรมที่เปิดอยู่ ปากกาหมึกซึม และเส้นเชื่อมโยงโหนดสีเหลืองอำพันและน้ำเงินโคบอลต์บนพื้นกระดาษอุ่น"
+              width="1280"
+              height="720"
+            />
+          </div>
+          <figcaption>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+            ระบบสีกระดาษอุ่น (<code>#FFFBEB</code>), หมึกสีกรมท่าเข้ม (<code>#0F172A</code>), สีเหลืองอำพัน (<code>#D97706</code>) และสีน้ำเงินลิงก์ (<code>#2563EB</code>) ถูกเลือกผ่าน <code>UI UX Pro Max</code>
+          </figcaption>
+        </figure>
+      </header>
+
+      <div class="prose">
+        <section id="intro">
+          <p class="lead-para">
+            ปัญหาที่พบบ่อยที่สุดเวลาใช้ผู้ช่วยเขียนโค้ดด้วย AI ไม่ใช่เพราะมันเขียนโค้ดไม่เก่ง
+            แต่เป็นเพราะมันมักเลือกทางลัดที่สุดเสมอ: ข้ามการวางสเปก เดาโทนสีเอง วาด UI หน้าตาเหมือนเดิมทุกเว็บ
+            และข้ามการเปิดเบราว์เซอร์ตรวจดูผลลัพธ์จริง
+          </p>
+          <p>
+            สกิลทั้ง 4 ตัวจากคลิปวิดีโอช่วยปิดช่องว่างคนละด้านของวงจรพัฒนาซอฟต์แวร์
+            จุดสำคัญที่สุดที่คลิปย้ำไว้ชัดเจนคือ <strong>อย่าติดตั้งทั้ง 4 ตัวรวดเดียว</strong>
+            ให้เลือกตัวที่แก้ปัญหาที่คุณเจออยู่ก่อน เพราะบางสกิลอาจมีชื่อคำสั่งซ้ำกัน
+            และทุกสคริปต์ควรอ่านก่อนรันเสมอ
+          </p>
+
+          <blockquote class="editorial-quote">
+            “ดีไซน์ที่ดีทำให้ผลิตภัณฑ์ใช้งานได้ง่าย ส่วนกระบวนการที่ดีทำให้เราไว้ใจโค้ดที่ปล่อยออกไปได้จริง”
+          </blockquote>
+        </section>
+
+        <section id="workflow-map">
+          <h2><span class="section-num">00</span>แผนภาพการทำงานร่วมกัน (Interactive)</h2>
+          <p>
+            ได้รับแรงบันดาลใจจากแนวคิดของ <strong>Archify</strong> ที่เปลี่ยนแผนหรือระบบให้เป็นแผนภาพที่กดสำรวจได้ทันที
+            ลองคลิกแต่ละขั้นตอนด้านล่างเพื่อดูบทบาท ลิงก์ GitHub และเคล็ดลับการใช้งานจริงของแต่ละสกิล
+          </p>
+
+          <div class="diagram-panel" role="region" aria-label="แผนภาพวงจรการใช้งาน 4 สกิล">
+            <div class="diagram-head">
+              <h3 class="diagram-title">4-Skill Delivery Pipeline</h3>
+              <p class="diagram-hint">คลิกหรือกด Enter บนแต่ละกล่องเพื่อดูรายละเอียด</p>
+            </div>
+
+            <div class="diagram-scroll">
+              <svg class="workflow-svg" viewBox="0 0 820 156" role="img" aria-label="แผนภาพเชื่อมโยงขั้นตอนตั้งแต่ agent-skills, UI UX Pro Max, Archify และ gstack">
+                <defs>
+                  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 8 5 L 0 9 z" fill="currentColor" style="color: var(--border-strong);" />
+                  </marker>
+                </defs>
+
+                <!-- Connectors -->
+                <path class="wf-connector" d="M 188 78 L 218 78" marker-end="url(#arrow)" />
+                <path class="wf-connector" d="M 396 78 L 426 78" marker-end="url(#arrow)" />
+                <path class="wf-connector" d="M 604 78 L 634 78" marker-end="url(#arrow)" />
+
+                <!-- Node 1: agent-skills -->
+                <g class="wf-node is-selected" data-node="agent-skills" tabindex="0" role="button" aria-pressed="true" aria-label="ขั้นตอนที่ 1: agent-skills">
+                  <rect x="12" y="24" width="174" height="108" rx="12" />
+                  <text class="wf-step" x="28" y="52">STEP 01 · PLAN</text>
+                  <text class="wf-label" x="28" y="79">agent-skills</text>
+                  <text class="wf-sub" x="28" y="102">สเปก → แผน → ปล่อยของ</text>
+                  <text class="wf-sub" x="28" y="118">126,823 stars</text>
+                </g>
+
+                <!-- Node 2: UI UX Pro Max -->
+                <g class="wf-node" data-node="ui-ux-pro-max" tabindex="0" role="button" aria-pressed="false" aria-label="ขั้นตอนที่ 2: UI UX Pro Max">
+                  <rect x="220" y="24" width="174" height="108" rx="12" />
+                  <text class="wf-step" x="236" y="52">STEP 02 · DESIGN</text>
+                  <text class="wf-label" x="236" y="79">UI UX Pro Max</text>
+                  <text class="wf-sub" x="236" y="102">สี ฟอนต์ เลย์เอาต์</text>
+                  <text class="wf-sub" x="236" y="118">172,409 stars</text>
+                </g>
+
+                <!-- Node 3: Archify -->
+                <g class="wf-node" data-node="archify" tabindex="0" role="button" aria-pressed="false" aria-label="ขั้นตอนที่ 3: Archify">
+                  <rect x="428" y="24" width="174" height="108" rx="12" />
+                  <text class="wf-step" x="444" y="52">STEP 03 · DIAGRAM</text>
+                  <text class="wf-label" x="444" y="79">Archify</text>
+                  <text class="wf-sub" x="444" y="102">แผนภาพที่กดดูได้</text>
+                  <text class="wf-sub" x="444" y="118">114,270 stars</text>
+                </g>
+
+                <!-- Node 4: gstack -->
+                <g class="wf-node" data-node="gstack" tabindex="0" role="button" aria-pressed="false" aria-label="ขั้นตอนที่ 4: gstack">
+                  <rect x="636" y="24" width="172" height="108" rx="12" />
+                  <text class="wf-step" x="652" y="52">STEP 04 · QA</text>
+                  <text class="wf-label" x="652" y="79">gstack</text>
+                  <text class="wf-sub" x="652" y="102">ค้านไอเดีย &amp; หาบั๊ก</text>
+                  <text class="wf-sub" x="652" y="118">145,866 stars</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="diagram-detail" id="diagram-detail" aria-live="polite">
+              <div>
+                <h4 class="diagram-detail-title" id="dd-title">agent-skills (Addy Osmani)</h4>
+                <p class="diagram-detail-role" id="dd-role">
+                  จัดระเบียบการทำงานของ AI เป็นขั้นตอนชัดเจน ตั้งแต่การเขียนสเปก แตกงาน ลงมือสร้าง ทดสอบ ไปจนถึงปล่อยงานจริง
+                </p>
+                <p class="diagram-detail-tip" id="dd-tip">
+                  <strong>ตัวอย่างในหน้านี้:</strong> เอกสาร <code>SPEC.md</code> และรายการ acceptance criteria ที่กำหนดก่อนลงมือเขียน CSS/JS
+                </p>
+              </div>
+              <div class="diagram-detail-meta">
+                <span class="diagram-detail-stars" id="dd-stars">126,823 ★</span>
+                <a id="dd-link" href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">ดูบน GitHub →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="skill-ui-ux">
+          <h2><span class="section-num">01</span>UI UX Pro Max — เลือกสี ฟอนต์ และเลย์เอาต์ก่อนเริ่มเขียนโค้ด</h2>
+          <div class="skill-meta">
+            <span class="skill-meta-item">Repo: <strong><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">nextlevelbuilder/ui-ux-pro-max-skill</a></strong></span>
+            <span class="skill-meta-item">Stars: <strong>172,409</strong></span>
+            <span class="skill-meta-item">ข้อกำหนด: <strong>Python 3</strong></span>
+          </div>
+          <p>
+            สกิลนี้ไม่ได้แค่บอกให้ AI “ออกแบบสวย ๆ” แต่มาพร้อมฐานข้อมูลดีไซน์แบบออฟไลน์และสคริปต์
+            <code>search.py</code> ที่ค้นหาแบบ BM25 เพื่อสร้าง <strong>Design System</strong>
+            ให้ตรงกับประเภทผลิตภัณฑ์ก่อนลงมือเขียนโค้ดจริง ไม่ว่าจะเป็นคู่สี คู่ฟอนต์ สไตล์เลย์เอาต์
+            หรือกฎด้าน Accessibility
+          </p>
+          <p>
+            สำหรับหน้า <strong>ยูเอ็กซ์ยูไอ Pages</strong> นี้ เราได้รันสคริปต์ <code>search.py --design-system</code> จริง ๆ
+            และได้คำแนะนำเป็นสไตล์ <strong>Minimalism &amp; Swiss Style</strong> โทนกระดาษอุ่นสบายตา
+            จับคู่กับ <code>Playfair Display</code>, <code>IBM Plex Sans Thai</code> และ <code>JetBrains Mono</code>
+          </p>
+
+          <div class="command-box">
+            <code>python3 .claude/skills/ui-ux-pro-max/scripts/search.py "editorial reading page" --design-system</code>
+            <button type="button" class="copy-btn" data-copy="python3 .claude/skills/ui-ux-pro-max/scripts/search.py &quot;editorial reading page&quot; --design-system">
+              คัดลอก
+            </button>
+          </div>
+        </section>
+
+        <section id="skill-gstack">
+          <h2><span class="section-num">02</span>gstack — ค้านไอเดีย หาบั๊ก และทดลองกดในเบราว์เซอร์จริง</h2>
+          <div class="skill-meta">
+            <span class="skill-meta-item">Repo: <strong><a href="https://github.com/garrytan/gstack" target="_blank" rel="noopener noreferrer">garrytan/gstack</a></strong></span>
+            <span class="skill-meta-item">Stars: <strong>145,866</strong></span>
+            <span class="skill-meta-item">ผู้สร้าง: <strong>Garry Tan</strong></span>
+          </div>
+          <p>
+            แนวคิดหลักของ <code>gstack</code> คือเปลี่ยน AI จากคนที่คอย “เห็นด้วยทุกอย่าง” ให้กลายเป็นทีมรีวิวที่จริงจัง
+            มีทั้งบทบาทช่วยท้าทายสมมติฐาน ช่วยไล่ตรวจบั๊ก และเปิดเบราว์เซอร์จริงเพื่อลองคลิกและตรวจสอบหน้าตา UI
+            ก่อนจะยอมให้ปล่อยโค้ดขึ้น production
+          </p>
+          <p>
+            จุดที่นำมาประยุกต์กับหน้า Reading Page นี้โดยตรงคือการทำ <strong>QA ในเบราว์เซอร์จริง</strong>:
+            ตรวจดูการตัดบรรทัดภาษาไทย ระยะห่างขอบกระดาษ การสลับธีมมืด–สว่าง และความชัดเจนของปุ่มควบคุม
+            ไม่ใช่แค่เขียนไฟล์เสร็จแล้วเชื่อว่ามันน่าจะทำงานได้
+          </p>
+
+          <div class="command-box">
+            <code>git clone https://github.com/garrytan/gstack.git</code>
+            <button type="button" class="copy-btn" data-copy="git clone https://github.com/garrytan/gstack.git">
+              คัดลอก
+            </button>
+          </div>
+        </section>
+
+        <section id="skill-agent">
+          <h2><span class="section-num">03</span>agent-skills — ทำงานเป็นขั้นตอนตั้งแต่สเปกจนปล่อยของ</h2>
+          <div class="skill-meta">
+            <span class="skill-meta-item">Repo: <strong><a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">addyosmani/agent-skills</a></strong></span>
+            <span class="skill-meta-item">Stars: <strong>126,823</strong></span>
+            <span class="skill-meta-item">ผู้สร้าง: <strong>Addy Osmani</strong></span>
+          </div>
+          <p>
+            <code>agent-skills</code> รวบรวมกระบวนการวิศวกรรมซอฟต์แวร์แบบ production-grade
+            เพื่อให้ AI เดินตามลำดับที่ชัดเจน: <strong>เขียนสเปก → วางแผน → สร้างทีละส่วน → ตรวจสอบ → ส่งมอบ</strong>
+            แต่ละขั้นมีเกณฑ์ผ่านที่ชัดเจน ช่วยลดอาการโค้ดกระโดดหรือลืมเคสสำคัญ
+          </p>
+          <ul>
+            <li><strong>Spec first:</strong> สรุปเป้าหมายและขอบเขตไว้ในไฟล์ <code>SPEC.md</code> ก่อนเริ่มลงมือ</li>
+            <li><strong>System before components:</strong> วาง design tokens ใน <code>styles.css</code> และ <code>DESIGN_SYSTEM.md</code> ให้เรียบร้อย</li>
+            <li><strong>Verify before ship:</strong> ตรวจการใช้งานจริงและการเข้าถึงผ่านคีย์บอร์ดก่อน push ขึ้น GitHub</li>
+          </ul>
+        </section>
+
+        <section id="skill-archify">
+          <h2><span class="section-num">04</span>Archify — เปลี่ยนไอเดียและโค้ดเป็นแผนภาพที่กดดูได้</h2>
+          <div class="skill-meta">
+            <span class="skill-meta-item">Repo: <strong><a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">tt-a1i/archify</a></strong></span>
+            <span class="skill-meta-item">Stars: <strong>114,270</strong></span>
+            <span class="skill-meta-item">จุดเด่น: <strong>Interactive Diagrams</strong></span>
+          </div>
+          <p>
+            แทนที่จะอ่านคำอธิบายระบบยาว ๆ เพียงอย่างเดียว <code>Archify</code> ช่วยแปลงโครงสร้างโค้ด
+            หรือแผนการทำงานให้กลายเป็นแผนภาพเชิงโต้ตอบที่คลิกดูความสัมพันธ์ได้จริง
+            เหมาะทั้งตอนเริ่มวางสถาปัตยกรรมระบบ ตอนรีวิว Pull Request และตอนทำเอกสารสำหรับผู้อ่านใหม่
+          </p>
+          <p>
+            ในหน้า Reading Page นี้ แผนภาพ <a href="#workflow-map">4-Skill Delivery Pipeline</a> ด้านบน
+            จำลองประสบการณ์นั้นโดยตรง: โครงสร้างกระชับ ใช้ SVG คมชัด ปรับสีตามธีมกระดาษอุ่น–สว่าง–มืด
+            และกดสลับดูรายละเอียดของแต่ละโหนดได้ทั้งด้วยเมาส์และคีย์บอร์ด
+          </p>
+
+          <div class="command-box">
+            <code>npx skills add tt-a1i/archify -g</code>
+            <button type="button" class="copy-btn" data-copy="npx skills add tt-a1i/archify -g">
+              คัดลอก
+            </button>
+          </div>
+        </section>
+
+        <section id="comparison">
+          <h2><span class="section-num">05</span>ตารางเปรียบเทียบทั้ง 4 สกิล</h2>
+          <p>สรุปบทบาทและจุดเริ่มต้นที่เหมาะกับแต่ละทีมเพื่อให้เลือกติดตั้งทีละตัวได้ง่ายขึ้น</p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>สกิล</th>
+                  <th>Stars (GitHub)</th>
+                  <th>แก้ปัญหาอะไร</th>
+                  <th>เหมาะจะเริ่มเมื่อไร</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>UI UX Pro Max</strong></td>
+                  <td class="num">172,409</td>
+                  <td>สี ฟอนต์ เลย์เอาต์ และการตรวจ UX</td>
+                  <td>เมื่อหน้าเว็บดูจืดหรือไม่สม่ำเสมอ</td>
+                </tr>
+                <tr>
+                  <td><strong>gstack</strong></td>
+                  <td class="num">145,866</td>
+                  <td>ท้าทายไอเดีย รีวิวบั๊ก และ QA เบราว์เซอร์</td>
+                  <td>เมื่ออยากมั่นใจก่อนปล่อยงานจริง</td>
+                </tr>
+                <tr>
+                  <td><strong>agent-skills</strong></td>
+                  <td class="num">126,823</td>
+                  <td>คุมขั้นตอนตั้งแต่สเปกจนปล่อยโค้ด</td>
+                  <td>เมื่อโปรเจกต์เริ่มใหญ่และซับซ้อน</td>
+                </tr>
+                <tr>
+                  <td><strong>Archify</strong></td>
+                  <td class="num">114,270</td>
+                  <td>สร้างแผนภาพระบบที่กดสำรวจได้</td>
+                  <td>เมื่อต้องอธิบายโครงสร้างให้คนอื่นเข้าใจ</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="checklist">
+          <h2><span class="section-num">06</span>ข้อควรระวังและเช็กลิสต์ก่อนนำไปใช้</h2>
+
+          <div class="callout" role="note">
+            <h3 class="callout-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                <line x1="12" y1="9" x2="12" y2="13" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+              มุมมองเชิงวิพากษ์ (Critical Check)
+            </h3>
+            <ul>
+              <li><strong>จำนวนดาวไม่ได้รับประกันความปลอดภัย:</strong> อ่านไฟล์ <code>SKILL.md</code> และสคริปต์ก่อนติดตั้งทุกครั้ง</li>
+              <li><strong>ทยอยติดตั้งทีละตัว:</strong> หลีกเลี่ยงการลงพร้อมกันทั้งหมดเพราะชื่อ slash command อาจชนกันได้</li>
+              <li><strong>ตรวจสอบเงื่อนไขก่อนใช้:</strong> ข้อมูลฟีเจอร์และจำนวนดาวบน GitHub เปลี่ยนแปลงได้ตลอดเวลา</li>
+            </ul>
+          </div>
+
+          <p>ลองติ๊กเช็กลิสต์นี้เมื่อนำแนวคิดไปใช้กับโปรเจกต์ Reading Page หรือเว็บต่อไปของคุณ (บันทึกสถานะไว้ในเบราว์เซอร์อัตโนมัติ):</p>
+
+          <ul class="checklist" id="qa-checklist">
+            <li>
+              <label class="check-label">
+                <input type="checkbox" data-check="design-system" />
+                <span>กำหนด Design Tokens (สี, ฟอนต์, contrast ≥ 4.5:1) ก่อนเริ่มเขียนหน้าเว็บ</span>
+              </label>
+            </li>
+            <li>
+              <label class="check-label">
+                <input type="checkbox" data-check="spec" />
+                <span>เขียนสเปกและ acceptance criteria สั้น ๆ ให้ชัดเจนก่อนลงมือ</span>
+              </label>
+            </li>
+            <li>
+              <label class="check-label">
+                <input type="checkbox" data-check="diagram" />
+                <span>เพิ่มแผนภาพหรือโครงสร้างสารบัญที่ช่วยให้ผู้อ่านเห็นภาพรวมเร็ว</span>
+              </label>
+            </li>
+            <li>
+              <label class="check-label">
+                <input type="checkbox" data-check="qa" />
+                <span>เปิดทดสอบบนเบราว์เซอร์จริง ทั้งธีมมืด–สว่าง ขนาดตัวอักษร และหน้าจอมือถือ</span>
+              </label>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <footer class="article-footer">
+        <span>ยูเอ็กซ์ยูไอ Pages · Editorial Reading Prototype</span>
+        <span>
+          อ้างอิงแนวคิดจาก
+          <a href="https://www.youtube.com/shorts/c6iW6Vux1LI" target="_blank" rel="noopener noreferrer">Readme 1st TH</a>
+          และโอเพนซอร์สทั้ง 4 บน GitHub
+        </span>
+      </footer>
+    </article>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
